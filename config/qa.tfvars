@@ -41,8 +41,8 @@ branding_settings = {
   manage   = true
   logo_url = "https://webobjects2.cdw.com/is/image/CDW/c-dw23-logo-no-tag-88x48?$transparent$"
   colors = {
-    primary         = "#_placeholder_color_"
-    page_background = "#_placeholder_color_"
+    primary         = "#123456"
+    page_background = "#123488"
   }
 }
 
@@ -77,7 +77,7 @@ guardian_settings = {
 }
 
 log_streams_settings = {
-  manage = true
+  manage = false
   streams = {
     "splunk_cribl" = {
       name   = "Cribl"
